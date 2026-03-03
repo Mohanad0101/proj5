@@ -4,6 +4,11 @@ def greet(name: str) -> str:
     """Возвращает приветственное сообщение."""
     return f"Hello, {name}!"
 
+def farewell(name: str) -> str:
+    """Возвращает прощальное сообщение."""
+    return f"Goodbye, {name}!"
+
+
 if __name__ == "__main__":
     print(greet("World"))
 
